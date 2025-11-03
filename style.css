@@ -1,0 +1,115 @@
+body {
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+		Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+
+	margin-bottom: 20px;
+}
+
+#headerId {
+	font-style: normal;
+	font-weight: normal;
+	font-size: 40px;
+}
+
+header {
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+}
+
+#shop-name {
+	font-size: 50px;
+	font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+		"Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+	background-color: black;
+	border-radius: 5px;
+	color: whitesmoke;
+	margin: 10px 0px;
+	padding: 10px 20px;
+}
+
+#div-sale {
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	margin-bottom: 50px;
+}
+
+#bigSale {
+	color: rgb(202, 25, 25);
+	font-style: italic;
+	font-size: 30px;
+}
+
+#allProducts {
+	display: flex;
+	gap: 90px;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: flex-start;
+}
+
+.section-class {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 350px;
+	min-height: 550px;
+	text-align: center;
+}
+
+.jacket-photo {
+	width: 100%;
+	height: 400px; /* одинаковая высота */
+	object-fit: cover;
+	margin-bottom: 10px;
+}
+
+.jacket-photo-red {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	margin-bottom: 10px;
+}
+
+p {
+	margin: 0;
+}
+
+button {
+	background-color: black;
+	color: whitesmoke;
+	width: 100%;
+	height: 40px;
+	border-radius: 20px;
+	font-weight: bold;
+	margin-top: 10px;
+	font-size: 17px;
+	cursor: pointer;
+}
+
+.jacket-name {
+	font-weight: 600;
+	font-size: 18px;
+	margin: 10px 0px;
+}
+
+.jacket-price {
+	font-weight: 500;
+	margin: 8px 0px;
+	font-size: 18px;
+}
+
+.under-photo-text {
+	display: block;
+}
+
+footer {
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	color: gray;
+	font-style: italic;
+	margin-top: 200px;
+}
